@@ -10,7 +10,7 @@ repositories {
 
 dependencies {
     minecraft("com.mojang:minecraft:$mcVersion")
-    mappings(bnet.fabricmc:yarn:$mcVersion+build.3:v2")
+    mappings("net.fabricmc:yarn:$mcVersion+build.3:v2")
     modImplementation("net.fabricmc:fabric-loader:0.16.9")
     modImplementation("net.fabricmc.fabric-api:fabric-api:0.110.0+$mcVersion")
     
