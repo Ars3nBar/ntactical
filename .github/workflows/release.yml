@@ -28,7 +28,7 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v6
         with:
-          gradle-version: '8.10.2'
+          gradle-version: '8.11.1'
 
       - name: Build all versions (Stonecutter)
         run: gradle chiseledBuild
@@ -42,10 +42,10 @@ jobs:
       - name: Generate version & changelog
         id: meta
         run: |
-          TAG="v1.0.${{ github.run_number }}"
+          TAG="v1.0.${ github.run_number }"
           echo "tag=$TAG" >> $GITHUB_OUTPUT
 
-          PREV_TAG=$(git describe --tags --abbrev=0 2>/dev/null || echo "")
+          PREV_TAG=(git describe --tags --abbrev=0 2>/dev/null || echo "")
           if [ -z "$PREV_TAG" ]; then
             CHANGES=$(git log --pretty=format:"- %s (%h)" -n 20)
           else
