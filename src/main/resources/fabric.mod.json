@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "ntactical",
+  "version": "${version}",
+  "name": "N-Tactical",
+  "description": "Современные 3D-радары, голографические экраны и тактическое вооружение.",
+  "authors": ["MirTime Dev"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ntactical.NTacticalMod"
+    ],
+    "client": [
+      "com.ntactical.NTacticalClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.7"
+  }
+}
